@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Flux Mileage by CreateEase Studio. Learn about location, local trip records, Google sign-in, PRO purchases, and data deletion.">
+  <title>Flux Mileage — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; --ink: #24212d; --muted: #64606e; --accent: #6740b8; --line: #e6e1ed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f6fa; color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 860px; margin: 32px auto; padding: 36px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); line-height: 1.15; }
+    h2 { margin: 30px 0 10px; font-size: 21px; line-height: 1.3; }
+    h3 { margin: 20px 0 8px; font-size: 17px; }
+    p { margin: 10px 0; }
+    ul { padding-left: 23px; margin: 10px 0; }
+    li { margin: 7px 0; }
+    a { color: var(--accent); overflow-wrap: anywhere; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .meta, footer { color: var(--muted); font-size: 14px; }
+    .summary { background: #f2eef9; border-radius: 14px; padding: 15px 18px; margin: 22px 0; }
+    nav { padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    nav a { display: inline-block; margin: 4px 16px 4px 0; }
+    section { scroll-margin-top: 20px; }
+    footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); }
+    @media (max-width: 600px) { main { margin: 0; padding: 24px 18px; border: 0; border-radius: 0; } }
+    @media print { body { background: white; } main { margin: 0; padding: 0; border: 0; } nav { display: none; } a { color: inherit; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p><strong>Flux Mileage</strong> · CreateEase Studio</p>
+    <p class="meta">Effective date and last updated: <time datetime="2026-12-03">3 December 2026</time></p>
+  </header>
+
+  <p>CreateEase Studio (“we”, “us”, or “our”) provides Flux Mileage, an Android application for recording vehicle trips, mileage, working locations, and reports. This policy explains how information is handled when you use the app and its account and PRO features.</p>
+  <p>Privacy contact: <a href="mailto:createease.studio@gmail.com">createease.studio@gmail.com</a>.</p>
+
+  <aside class="summary" aria-label="Privacy overview">
+    <strong>At a glance:</strong> Trip history is primarily stored on your device. Google sign-in, trial and allowance administration, and PRO purchase verification use online services. Maps and address lookup can send location-related requests to their providers. The app does not provide automatic cloud synchronization of your trip database.
+  </aside>
+
+  <nav aria-label="Policy sections">
+    <a href="#information">Information</a>
+    <a href="#location">Location</a>
+    <a href="#services">Service providers</a>
+    <a href="#retention">Retention</a>
+    <a href="#account-deletion">Account and data deletion</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="information">
+    <h2>1. Information handled by the app</h2>
+    <h3>Trip and vehicle records on your device</h3>
+    <p>Depending on the features you use, local records may contain:</p>
+    <ul>
+      <li>Precise GPS coordinates, route points, start and end locations, addresses, trip dates and times, distance, speed, movement, stops, pauses, and GPS data gaps.</li>
+      <li>Saved working locations and trip stops, including names, types, coordinates, arrival and departure times, addresses, and notes.</li>
+      <li>Vehicle details, including make, model, registration number, year, fuel type, odometer readings, notes, and an image you select.</li>
+      <li>Optional driver and company information, company logos, trip purposes, manual mileage entries, mileage corrections, and edit history.</li>
+      <li>App preferences, such as units, language, appearance, selected vehicle, and recording settings.</li>
+    </ul>
+    <p>These records are stored in the app’s local storage. Our Firebase account and purchase backend does not receive your trip database, route history, working-location database, vehicle images, or exported reports as part of its normal operation.</p>
+
+    <h3>Google account and access information</h3>
+    <p>When you sign in with Google, Google and Firebase Authentication process your sign-in credentials and account information. We use identifiers such as your Firebase user ID and Google-linked account identifier, your email address, and the profile information made available through sign-in to identify your account and provide account-based features. The app does not receive or store your Google password.</p>
+    <p>Firebase stores account and access records, including trial activation dates, access status, and limited free-trip usage receipts. Usage receipts contain a generated trip identifier, the allowance month, and a synchronization timestamp; they do not contain the trip’s route, distance, addresses, or coordinates. These records help administer the trial and free allowance and reduce repeated-trial abuse.</p>
+
+    <h3>Purchase information</h3>
+    <p>Google Play processes payments. We receive and process purchase metadata, such as product and plan identifiers, purchase tokens, an obfuscated account identifier, purchase status, verification timestamps, and subscription validity or renewal information. We use this information to verify, acknowledge, restore, and manage PRO access. We do not receive your full payment-card number or card security code.</p>
+
+    <h3>Technical information and support</h3>
+    <p>Online services may process IP addresses, request timestamps, user-agent or device information, app and SDK versions, service identifiers, and diagnostic information needed to operate and secure those services. Our operational diagnostics include error categories and processing durations. We do not intentionally include route coordinates, account passwords, or purchase tokens in diagnostic logs.</p>
+    <p>If you contact us, we process your email address, correspondence, and any information you choose to provide. Please avoid sending complete route histories or other sensitive records unless they are necessary for your support request.</p>
+  </section>
+
+  <section id="location">
+    <h2>2. Location and background recording</h2>
+    <p>Precise location is used to record routes, calculate mileage and movement, identify trip start and end points, and associate trips with working locations.</p>
+    <p><strong>When automatic recording is enabled, the app can monitor location and movement before a trip begins so it can detect driving and start recording automatically.</strong> With background-location permission, monitoring and trip recording can continue while the app is not visible or the screen is off. An ongoing notification is used for the background location service, subject to Android notification settings.</p>
+    <p>Physical-activity recognition is used to help detect vehicle movement. Manual GPS recording uses the Start and Finish controls. You can turn off automatic recording, finish an active trip, or change location and physical-activity permissions in Android settings. Revoking permissions may prevent or interrupt the related features.</p>
+    <p>Maps and address lookup may send coordinates, a requested map area, or other location-related requests to Google or the device’s location/geocoding provider. This is separate from storing the trip database locally. Android location services may also process location information under the provider’s own settings and privacy terms.</p>
+  </section>
+
+  <section id="purposes">
+    <h2>3. How information is used</h2>
+    <ul>
+      <li>Record and display trips, mileage, locations, vehicle information, and reports.</li>
+      <li>Detect driving and operate the recording features you enable.</li>
+      <li>Authenticate your account and administer trial, free-plan, and PRO access.</li>
+      <li>Verify payments, restore purchases, prevent unauthorized access, and handle support requests.</li>
+      <li>Maintain reliability, diagnose technical problems, prevent abuse, and meet applicable legal obligations.</li>
+    </ul>
+    <p>Depending on applicable law and the activity, processing is based on providing the service you request, your consent where required, legitimate interests in operating and securing the service, or legal obligations. You may withdraw optional permissions or consent through the relevant controls.</p>
+  </section>
+
+  <section id="services">
+    <h2>4. Service providers and disclosure</h2>
+    <p>We use the following Google services as applicable to the features you use:</p>
+    <ul>
+      <li><strong>Google sign-in and Firebase Authentication:</strong> account authentication and identity management.</li>
+      <li><strong>Cloud Firestore and Cloud Functions:</strong> account access records, trial and allowance administration, and server-side purchase verification.</li>
+      <li><strong>Google Maps SDK, Google Play services, and Android location/geocoding services:</strong> maps, location, movement detection, and address lookup. Maps services may process request and device metadata, IP addresses, SDK identifiers, map interactions, and SDK crash information.</li>
+      <li><strong>Google Play Billing:</strong> purchase processing, subscription management, purchase status, and restoration.</li>
+    </ul>
+    <p>These providers process information according to their service terms and privacy documentation, including the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+    <p>We do not sell your personal information or share it for cross-context behavioral advertising. The app does not include advertising SDKs or an app-level advertising or behavioral-analytics feature. Operational information processed by service providers is described above.</p>
+    <p>We may disclose information when legally required, to respond to lawful requests, to protect rights and security, or to service providers acting on our behalf for the purposes described in this policy.</p>
+  </section>
+
+  <section id="exports">
+    <h2>5. Reports, sharing, and backups</h2>
+    <p>Reports and backups can contain sensitive information, including names, registration numbers, addresses, precise route points, and trip history. Report contents depend on your export settings. Backup archives may include the local trip database, profile and company details, preferences, and selected images.</p>
+    <p>You choose whether and where to save or share an export or backup. If you select email, cloud storage, a messaging app, or another destination, that provider receives the selected file and handles it under its own terms. Files shared with an employer or another recipient are also controlled by that recipient.</p>
+    <p>Exported files are not automatically password-protected or encrypted by Flux Mileage. Keep them in a secure location and share them only with intended recipients.</p>
+    <p>The app does not offer automatic cloud backup or synchronization of trip records. Signing in with Google alone does not restore local trips after uninstalling or changing devices. Android or manufacturer device-transfer behavior may vary.</p>
+  </section>
+
+  <section id="security">
+    <h2>6. Storage, security, and international processing</h2>
+    <p>Local app storage is protected by Android’s application-access controls. Online account and purchase services use encrypted network connections and access controls. PRO access is based on purchase verification rather than trusting an unverified purchase notification alone.</p>
+    <p>No storage or transmission method is completely secure. Protect your device, Google account, exported files, and backups.</p>
+    <p>Google and other service providers may process information in countries other than your country of residence. Account, authentication, payment, infrastructure, and diagnostic services may have different processing locations. Where required, applicable safeguards for international transfers are used under the relevant service-provider terms and law.</p>
+  </section>
+
+  <section id="retention">
+    <h2>7. How long information is kept</h2>
+    <ul>
+      <li><strong>Local records:</strong> remain on your device until you delete them, clear app storage, or uninstall the app, subject to device behavior. Copies you export or transfer remain where you saved them.</li>
+      <li><strong>Account information:</strong> is retained while needed to operate your account and until an account-deletion request is processed, except for records we have a valid reason or legal obligation to retain.</li>
+      <li><strong>Purchase records:</strong> are retained as needed to provide and restore purchased access, handle disputes, prevent fraud, and meet legal obligations.</li>
+      <li><strong>Trial and allowance records:</strong> are retained to administer eligibility and usage limits and prevent repeated-trial abuse. A limited historical identifier and activation or usage record may be retained after account deletion where necessary and permitted for fraud prevention or legal obligations.</li>
+      <li><strong>Support and diagnostic records:</strong> are kept only as needed for support, reliability, security, and applicable retention requirements. Service-provider logs and backups follow the provider’s applicable retention and deletion processes.</li>
+    </ul>
+    <p>We delete or minimize information when it is no longer needed for the relevant purpose. Where an exception applies to a deletion request, we explain the retained categories and reason as appropriate.</p>
+  </section>
+
+  <section id="account-deletion">
+    <h2>8. Request account and data deletion</h2>
+    <p>You can request deletion of your <strong>Flux Mileage account and associated server-side data managed by CreateEase Studio</strong> by emailing <a href="mailto:createease.studio@gmail.com?subject=Flux%20Mileage%20account%20deletion">createease.studio@gmail.com</a> with the subject <strong>“Flux Mileage account deletion”</strong>.</p>
+    <p>Please send the request from the Google email address used in the app, or identify that address so we can verify account ownership. Do not send your password, payment-card details, or identity documents unless a lawful and proportionate verification process specifically requires further information.</p>
+    <p>After verification, we delete the app’s authentication account and associated server-side personal data, subject to the limited retention reasons explained above. We process requests within the time required by applicable law. Provider backup deletion may follow a separate technical schedule.</p>
+    <p>Deleting the Flux Mileage account does not delete your Google account. Signing out is not account deletion. Uninstalling the app or deleting trip history does not by itself delete your Firebase account or all server-side access records.</p>
+    <p>To remove local trip records, use the app’s trip-deletion controls or clear the app’s storage in Android settings. Remove any exported files or backups separately. We cannot remotely erase files held only on your device or copies you have shared with others.</p>
+    <p><strong>An account-deletion request does not automatically cancel a Google Play subscription.</strong> Manage or cancel it through Google Play’s <a href="https://play.google.com/store/account/subscriptions">Subscriptions settings</a>. Google may retain its own transaction records under its policies and legal obligations.</p>
+  </section>
+
+  <section id="choices">
+    <h2>9. Your choices and rights</h2>
+    <p>You can edit local information, delete individual or completed-trip records using the available app controls, export supported records, turn automatic recording on or off, and manage Android permissions. Notification permissions and settings can be changed through Android.</p>
+    <p>Depending on your location, you may have rights to access, correct, delete, or obtain a copy of personal information, restrict or object to certain processing, withdraw consent, or complain to a relevant data-protection authority. Contact us to make a request. We may need to verify ownership before disclosing or deleting account information.</p>
+  </section>
+
+  <section id="children">
+    <h2>10. Children</h2>
+    <p>Flux Mileage is intended for people managing vehicle mileage and work-related trips and is not directed to children under 13. We do not knowingly seek personal information from children under 13. If you believe a child has provided personal information, contact us so we can investigate and take appropriate action.</p>
+  </section>
+
+  <section id="changes">
+    <h2>11. Changes to this policy</h2>
+    <p>We may update this policy when app features, service providers, or legal requirements change. The updated policy will show a revised date. Where required, we will provide additional notice or request consent for material changes.</p>
+  </section>
+
+  <section id="contact">
+    <h2>12. Contact</h2>
+    <p><strong>CreateEase Studio</strong><br>
+      App: <strong>Flux Mileage</strong><br>
+      Email: <a href="mailto:createease.studio@gmail.com">createease.studio@gmail.com</a></p>
+  </section>
+
+  <footer>Flux Mileage · CreateEase Studio · Privacy Policy</footer>
+</main>
+</body>
+</html>
